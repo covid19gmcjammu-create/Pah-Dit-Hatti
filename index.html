@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pah Di Hatti | Family Restaurant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f7f5f2;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #4b2e1e;
+      color: #fff;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #f4c430;
+    }
+
+    /* Hero */
+    .hero {
+      height: 90vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/featured/?indian,food,restaurant');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #f4c430;
+      color: #000;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #d9aa1f;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 60px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 36px;
+      color: #4b2e1e;
+    }
+
+    /* About */
+    .about {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    /* Menu */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .menu-card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-card h3 {
+      color: #4b2e1e;
+      margin-bottom: 15px;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 15px;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    /* Contact */
+    .contact-box {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .contact-box p {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    /* Footer */
+    footer {
+      background: #4b2e1e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .hero h2 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Pah Di Hatti</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div>
+      <h2>Welcome to Pah Di Hatti</h2>
+      <p>Authentic Pahari & Indian Family Restaurant</p>
+      <a href="#menu" class="btn">View Menu</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="section-title">
+      <h2>About Us</h2>
+    </div>
+
+    <div class="about">
+      <p>
+        Pah Di Hatti is a family restaurant serving delicious Pahari and Indian cuisine
+        with love and quality. We focus on taste, hygiene, and customer satisfaction.
+        Enjoy a warm and comfortable dining experience with us.
+      </p>
+    </div>
+  </section>
+
+    <!-- Menu -->
+  <section id="menu">
+    <div class="section-title">
+      <h2>Our Menu</h2>
+    </div>
+
+    <div class="menu-grid">
+
+      <div class="menu-card">
+        <h3>Cold Beverages</h3>
+        <div class="menu-item"><span>Cold Drink</span><span>₹50</span></div>
+        <div class="menu-item"><span>Fresh Lime Soda</span><span>₹60</span></div>
+        <div class="menu-item"><span>Sweet Lassi</span><span>₹70</span></div>
+        <div class="menu-item"><span>Tea / Coffee</span><span>₹40</span></div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Starters / Shuruat</h3>
+        <div class="menu-item"><span>Paneer Pakora</span><span>₹120</span></div>
+        <div class="menu-item"><span>Veg Cutlet</span><span>₹110</span></div>
+        <div class="menu-item"><span>French Fries</span><span>₹100</span></div>
+        <div class="menu-item"><span>Chilli Paneer</span><span>₹160</span></div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Soups & Shorbas</h3>
+        <div class="menu-item"><span>Veg Soup</span><span>₹110</span></div>
+        <div class="menu-item"><span>Tomato Soup</span><span>₹120</span></div>
+        <div class="menu-item"><span>Hot & Sour Soup</span><span>₹130</span></div>
+        <div class="menu-item"><span>Manchow Soup</span><span>₹130</span></div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Indian Veg</h3>
+        <div class="menu-item"><span>Paneer Butter Masala</span><span>₹180</span></div>
+        <div class="menu-item"><span>Shahi Paneer</span><span>₹190</span></div>
+        <div class="menu-item"><span>Dal Makhani</span><span>₹150</span></div>
+        <div class="menu-item"><span>Mix Veg</span><span>₹140</span></div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Chinese Veg</h3>
+        <div class="menu-item"><span>Veg Chowmein</span><span>₹130</span></div>
+        <div class="menu-item"><span>Veg Fried Rice</span><span>₹140</span></div>
+        <div class="menu-item"><span>Veg Manchurian</span><span>₹150</span></div>
+        <div class="menu-item"><span>Hakka Noodles</span><span>₹140</span></div>
+      </div>
+
+      <div class="menu-card">
+        <h3>Special Thali</h3>
+        <div class="menu-item"><span>Veg Thali</span><span>₹180</span></div>
+        <div class="menu-item"><span>Deluxe Thali</span><span>₹220</span></div>
+        <div class="menu-item"><span>Pahari Thali</span><span>₹250</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Gallery -->
+
+  <section id="gallery">
+    <div class="section-title">
+      <h2>Gallery</h2>
+    </div>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/featured/?indian-food" alt="Food">
+      <img src="https://images.unsplash.com/featured/?restaurant-interior" alt="Interior">
+      <img src="https://images.unsplash.com/featured/?north-indian-food" alt="Food">
+      <img src="https://images.unsplash.com/featured/?dinner-table" alt="Table">
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-title">
+      <h2>Contact Us</h2>
+    </div>
+
+    <div class="contact-box">
+      <p><strong>Address:</strong> Pah Di Hatti, Jammu, J&K, India</p>
+      <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+      <p><strong>Opening Hours:</strong> 10:00 AM - 10:00 PM</p>
+      <p><strong>Email:</strong> info@pahdihatti.com</p>
+
+      <iframe
+        src="https://maps.google.com/maps?q=jammu&t=&z=13&ie=UTF8&iwloc=&output=embed"
+        width="100%"
+        height="250"
+        style="border:0; margin:20px 0; border-radius:8px;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+
+      <a href="https://wa.me/91XXXXXXXXXX" class="btn">Chat on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Pah Di Hatti | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
